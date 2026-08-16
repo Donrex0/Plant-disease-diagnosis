@@ -1,0 +1,16 @@
+
+torch
+torchvision
+transformers
+efficientnet-pytorch
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+grad-cam
+Pillow
+tqdm
+albumentations
