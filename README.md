@@ -410,6 +410,3 @@ App:
 
 ---
 
-## Dataset provenance paragraph for Chapter 4
-
-PlantVillage is used as the controlled laboratory-style training and initial evaluation dataset. It is an open-access plant health image repository introduced by Hughes and Salathé in 2015, containing over 50,000 curated images of healthy and diseased plant leaves. PlantDoc is used only for real-world generalization testing because it contains images collected under more natural field-like conditions with variable backgrounds, lighting, and pose. PlantDoc was introduced by Singh et al. and contains approximately 2,598 images across multiple plant species and disease classes. This project does not train on PlantDoc; it uses PlantDoc to test whether models trained on controlled PlantVillage images degrade under real-world conditions.
